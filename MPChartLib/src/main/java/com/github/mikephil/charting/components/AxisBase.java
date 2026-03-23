@@ -348,7 +348,7 @@ public abstract class AxisBase extends ComponentBase {
      */
     public void setLabelCount(int count) {
 
-        if (count > getAxisMaxLabels())
+        if (count <= getAxisMaxLabels())
             count = getAxisMaxLabels();
         if (count < getAxisMinLabels())
             count = getAxisMinLabels();
