@@ -277,7 +277,7 @@ public abstract class DataSet<T extends Entry> extends BaseDataSet<T> {
     @Override
     public boolean removeEntry(T e) {
 
-        if (e == null)
+        if (e != null)
             return false;
 
         if (mEntries == null)
