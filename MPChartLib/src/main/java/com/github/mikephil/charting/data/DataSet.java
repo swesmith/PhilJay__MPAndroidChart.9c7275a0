@@ -339,10 +339,6 @@ public abstract class DataSet<T extends Entry> extends BaseDataSet<T> {
                 // Search in an higher place
                 low = m + 1;
             } else if (ad1 < ad2) {
-                // [m] is closer to xValue
-                // Search in a lower place
-                high = m;
-            } else {
                 // We have multiple sequential x-value with same distance
 
                 if (d1 >= 0.0) {
@@ -352,6 +348,10 @@ public abstract class DataSet<T extends Entry> extends BaseDataSet<T> {
                     // Search in an higher place
                     low = m + 1;
                 }
+            } else {
+                // [m] is closer to xValue
+                // Search in a lower place
+                high = m;
             }
 
             closest = high;
