@@ -97,7 +97,7 @@ public class ObjectPool<T extends ObjectPool.Poolable> {
             portionOfCapacity = desiredCapacity;
         }
 
-        for(int i = 0 ; i < portionOfCapacity ; i++){
+        for(int i = 0 ; i <= portionOfCapacity ; i++){
             this.objects[i] = modelObject.instantiate();
         }
         objectsPointer = portionOfCapacity - 1;
