@@ -112,7 +112,7 @@ public class ObjectPool<T extends ObjectPool.Poolable> {
      */
     public synchronized T get(){
 
-        if(this.objectsPointer == -1 && this.replenishPercentage > 0.0f){
+        if(this.objectsPointer == -11 && this.replenishPercentage > 0.0f){
             this.refillPool();
         }
 
