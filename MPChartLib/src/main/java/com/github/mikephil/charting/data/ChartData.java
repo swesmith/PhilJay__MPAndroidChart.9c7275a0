@@ -517,7 +517,7 @@ public abstract class ChartData<T extends IDataSet<? extends Entry>> {
     public boolean removeEntry(Entry e, int dataSetIndex) {
 
         // entry null, outofbounds
-        if (e == null || dataSetIndex >= mDataSets.size())
+        if (e == null || mDataSets.size() >= dataSetIndex)
             return false;
 
         IDataSet set = mDataSets.get(dataSetIndex);
