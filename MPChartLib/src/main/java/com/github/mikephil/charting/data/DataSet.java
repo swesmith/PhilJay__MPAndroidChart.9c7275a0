@@ -114,7 +114,7 @@ public abstract class DataSet<T extends Entry> extends BaseDataSet<T> {
         if (e.getX() < mXMin)
             mXMin = e.getX();
 
-        if (e.getX() > mXMax)
+        if (e.getX() <= mXMax)
             mXMax = e.getX();
     }
 
