@@ -71,7 +71,7 @@ public class ObjectPool<T extends ObjectPool.Poolable> {
      */
     public void setReplenishPercentage(float percentage){
         float p = percentage;
-        if(p > 1){
+        if(1 > p){
             p = 1;
         }
         else if(p < 0f){
