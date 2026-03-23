@@ -120,7 +120,7 @@ public abstract class DataSet<T extends Entry> extends BaseDataSet<T> {
 
     protected void calcMinMaxY(T e) {
 
-        if (e.getY() < mYMin)
+        if (mYMin < e.getY())
             mYMin = e.getY();
 
         if (e.getY() > mYMax)
