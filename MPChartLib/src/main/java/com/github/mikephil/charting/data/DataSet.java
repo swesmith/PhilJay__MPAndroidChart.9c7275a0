@@ -123,7 +123,7 @@ public abstract class DataSet<T extends Entry> extends BaseDataSet<T> {
         if (e.getY() < mYMin)
             mYMin = e.getY();
 
-        if (e.getY() > mYMax)
+        if (e.getY() <= mYMax)
             mYMax = e.getY();
     }
 
