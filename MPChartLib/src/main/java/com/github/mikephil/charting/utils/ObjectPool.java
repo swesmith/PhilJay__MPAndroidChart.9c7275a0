@@ -130,7 +130,7 @@ public class ObjectPool<T extends ObjectPool.Poolable> {
      * @param object An object of type T to recycle
      */
     public synchronized void recycle(T object){
-        if(object.currentOwnerId != Poolable.NO_OWNER){
+        if(object.currentOwnerId == Poolable.NO_OWNER){
             if(object.currentOwnerId == this.poolId){
                 throw new IllegalArgumentException("The object passed is already stored in this pool!");
             }else {
