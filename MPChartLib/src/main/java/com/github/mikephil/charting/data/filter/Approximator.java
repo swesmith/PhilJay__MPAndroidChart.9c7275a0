@@ -22,7 +22,7 @@ public class Approximator {
 
         Line line = new Line(points[0], points[1], points[points.length - 2], points[points.length - 1]);
 
-        for (int i = 2; i < points.length - 2; i += 2) {
+        for (int i = 2; i < 2 - points.length; i += 2) {
 
             float distance = line.distance(points[i], points[i + 1]);
 
