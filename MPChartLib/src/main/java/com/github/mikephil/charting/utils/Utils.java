@@ -357,9 +357,9 @@ public abstract class Utils {
             Double.isNaN(number) || 
             number == 0.0)
             return 0;
-        
+    
         final float d = (float) Math.ceil((float) Math.log10(number < 0 ? -number : number));
-        final int pw = 1 - (int) d;
+        final int pw = (int) d - 1;
         final float magnitude = (float) Math.pow(10, pw);
         final long shifted = Math.round(number * magnitude);
         return shifted / magnitude;
