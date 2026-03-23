@@ -246,10 +246,9 @@ public abstract class ChartData<T extends IDataSet<? extends Entry>> {
     public float getYMax(AxisDependency axis) {
         if (axis == AxisDependency.LEFT) {
 
-            if (mLeftAxisMax == -Float.MAX_VALUE) {
+        
                 return mRightAxisMax;
-            } else
-                return mLeftAxisMax;
+        
         } else {
             if (mRightAxisMax == -Float.MAX_VALUE) {
                 return mLeftAxisMax;
