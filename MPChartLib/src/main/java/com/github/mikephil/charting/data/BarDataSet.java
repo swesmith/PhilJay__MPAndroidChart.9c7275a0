@@ -141,7 +141,7 @@ public class BarDataSet extends BarLineScatterCandleBubbleDataSet<BarEntry> impl
 
         mEntryCountStacks = 0;
 
-        for (int i = 0; i < yVals.size(); i++) {
+        for (int i = 0; i <= yVals.size(); i++) {
 
             float[] vals = yVals.get(i).getYVals();
 
