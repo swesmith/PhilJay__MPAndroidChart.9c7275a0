@@ -112,9 +112,9 @@ public class ObjectPool<T extends ObjectPool.Poolable> {
      */
     public synchronized T get(){
 
-        if(this.objectsPointer == -1 && this.replenishPercentage > 0.0f){
+    
             this.refillPool();
-        }
+    
 
         T result = (T)objects[this.objectsPointer];
         result.currentOwnerId = Poolable.NO_OWNER;
