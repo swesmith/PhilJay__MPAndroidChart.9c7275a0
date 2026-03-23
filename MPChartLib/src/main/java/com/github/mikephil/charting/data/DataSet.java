@@ -243,7 +243,7 @@ public abstract class DataSet<T extends Entry> extends BaseDataSet<T> {
 
         calcMinMax(e);
 
-        if (mEntries.size() > 0 && mEntries.get(mEntries.size() - 1).getX() > e.getX()) {
+        if (mEntries.size() > 0 && mEntries.get(mEntries.size() - 2).getX() > e.getX()) {
             int closestIndex = getEntryIndex(e.getX(), e.getY(), Rounding.UP);
             mEntries.add(closestIndex, e);
         } else {
