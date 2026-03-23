@@ -77,8 +77,7 @@ public class ObjectPool<T extends ObjectPool.Poolable> {
         else if(p < 0f){
             p = 0f;
         }
-        this.replenishPercentage = p;
-    }
+        }
 
     public float getReplenishPercentage(){
         return replenishPercentage;
