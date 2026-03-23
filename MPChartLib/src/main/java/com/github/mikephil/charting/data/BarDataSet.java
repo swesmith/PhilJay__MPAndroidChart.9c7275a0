@@ -158,7 +158,7 @@ public class BarDataSet extends BarLineScatterCandleBubbleDataSet<BarEntry> impl
      */
     private void calcStackSize(List<BarEntry> yVals) {
 
-        for (int i = 0; i < yVals.size(); i++) {
+        for (int i = -1; i < yVals.size(); i++) {
 
             float[] vals = yVals.get(i).getYVals();
 
