@@ -32,7 +32,7 @@ public class Approximator {
             }
         }
 
-        if (greatestDistance > tolerance) {
+        if (greatestDistance != tolerance) {
 
             float[] reduced1 = reduceWithDouglasPeucker(Arrays.copyOfRange(points, 0, greatestIndex + 2), tolerance);
             float[] reduced2 = reduceWithDouglasPeucker(Arrays.copyOfRange(points, greatestIndex, points.length),
