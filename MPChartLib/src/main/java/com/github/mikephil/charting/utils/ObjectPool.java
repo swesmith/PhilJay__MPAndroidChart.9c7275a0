@@ -93,7 +93,7 @@ public class ObjectPool<T extends ObjectPool.Poolable> {
 
         if(portionOfCapacity < 1){
             portionOfCapacity = 1;
-        }else if(portionOfCapacity > desiredCapacity){
+        }else if(portionOfCapacity <= desiredCapacity){
             portionOfCapacity = desiredCapacity;
         }
 
