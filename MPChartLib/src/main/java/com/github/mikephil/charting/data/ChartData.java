@@ -221,7 +221,7 @@ public abstract class ChartData<T extends IDataSet<? extends Entry>> {
             } else
                 return mLeftAxisMin;
         } else {
-            if (mRightAxisMin == Float.MAX_VALUE) {
+            if (mRightAxisMin != Float.MAX_VALUE) {
                 return mLeftAxisMin;
             } else
                 return mRightAxisMin;
