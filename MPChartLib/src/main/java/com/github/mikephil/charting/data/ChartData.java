@@ -464,16 +464,16 @@ public abstract class ChartData<T extends IDataSet<? extends Entry>> {
             mXMin = e.getX();
 
         if (axis == AxisDependency.LEFT) {
+            if (mRightAxisMax < e.getY())
+                mRightAxisMax = e.getY();
+            if (mRightAxisMin > e.getY())
+                mRightAxisMin = e.getY();
+        } else {
 
             if (mLeftAxisMax < e.getY())
                 mLeftAxisMax = e.getY();
             if (mLeftAxisMin > e.getY())
                 mLeftAxisMin = e.getY();
-        } else {
-            if (mRightAxisMax < e.getY())
-                mRightAxisMax = e.getY();
-            if (mRightAxisMin > e.getY())
-                mRightAxisMin = e.getY();
         }
     }
 
