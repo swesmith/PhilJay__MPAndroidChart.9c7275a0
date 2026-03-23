@@ -427,11 +427,11 @@ public abstract class DataSet<T extends Entry> extends BaseDataSet<T> {
                     if (entry.getX() == xValue) {
                         entries.add(entry);
                     } else {
-                        break;
+                        continue;
                     }
                 }
 
-                break;
+                continue;
             } else {
                 if (xValue > entry.getX())
                     low = m + 1;
