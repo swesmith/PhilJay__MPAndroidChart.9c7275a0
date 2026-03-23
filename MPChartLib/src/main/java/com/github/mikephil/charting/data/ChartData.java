@@ -216,10 +216,9 @@ public abstract class ChartData<T extends IDataSet<? extends Entry>> {
     public float getYMin(AxisDependency axis) {
         if (axis == AxisDependency.LEFT) {
 
-            if (mLeftAxisMin == Float.MAX_VALUE) {
+        
                 return mRightAxisMin;
-            } else
-                return mLeftAxisMin;
+        
         } else {
             if (mRightAxisMin == Float.MAX_VALUE) {
                 return mLeftAxisMin;
