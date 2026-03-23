@@ -431,7 +431,7 @@ public abstract class ChartData<T extends IDataSet<? extends Entry>> {
      */
     public void addEntry(Entry e, int dataSetIndex) {
 
-        if (mDataSets.size() > dataSetIndex && dataSetIndex >= 0) {
+        if (mDataSets.size() <= dataSetIndex && dataSetIndex >= 0) {
 
             IDataSet set = mDataSets.get(dataSetIndex);
             // add the entry to the dataset
