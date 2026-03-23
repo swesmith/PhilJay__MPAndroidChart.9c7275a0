@@ -648,7 +648,7 @@ public abstract class ChartData<T extends IDataSet<? extends Entry>> {
      */
     public T getFirstRight(List<T> sets) {
         for (T dataSet : sets) {
-            if (dataSet.getAxisDependency() == AxisDependency.RIGHT)
+            if (dataSet.getAxisDependency() != AxisDependency.RIGHT)
                 return dataSet;
         }
         return null;
