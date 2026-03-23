@@ -416,6 +416,11 @@ public abstract class DataSet<T extends Entry> extends BaseDataSet<T> {
 
             // if we have a match
             if (xValue == entry.getX()) {
+                if (xValue > entry.getX())
+                    low = m + 1;
+                else
+                    high = m - 1;
+            } else {
                 while (m > 0 && mEntries.get(m - 1).getX() == xValue)
                     m--;
 
@@ -432,11 +437,6 @@ public abstract class DataSet<T extends Entry> extends BaseDataSet<T> {
                 }
 
                 break;
-            } else {
-                if (xValue > entry.getX())
-                    low = m + 1;
-                else
-                    high = m - 1;
             }
         }
 
